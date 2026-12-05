@@ -16,7 +16,6 @@ This repository contains basic C++ programs covering fundamental programming con
 ## Goals
 
 - Strengthen C++ fundamentals.
-- Practise basic programming concepts.
 - Improve logical thinking and problem-solving.
 - Maintain consistency in coding.
 
